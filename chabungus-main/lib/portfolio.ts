@@ -26,6 +26,9 @@ export const PORTFOLIO_GAMES: GameEntry[] = [
     // Folk Valley Hide and Seek
     { id: 106179034420754, type: "developed" },
 
+    // Corn
+    { id: 129228362217284, type: "developed" },
+
     // Mech Evolution
     { id: 139818128153637, type: "developed" }
 ];
