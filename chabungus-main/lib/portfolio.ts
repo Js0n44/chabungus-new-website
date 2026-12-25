@@ -27,7 +27,7 @@ export const PORTFOLIO_GAMES: GameEntry[] = [
     { id: 106179034420754, type: "developed" },
 
     // Corn
-    { id: 129228362217284, type: "developed" },
+    { id: 129228362217284, type: "developed", ownership: 100 },
 
     // Mech Evolution
     { id: 139818128153637, type: "developed" }
